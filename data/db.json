@@ -339,6 +339,10 @@
     {
       "id": "p_mx63f3aohm4hit",
       "name": "Мирошин Александр"
+    },
+    {
+      "id": "p_mxvqy8zi74r949",
+      "name": "Кондауров Илья"
     }
   ],
   "tournaments": [
@@ -4271,6 +4275,70 @@
         {
           "playerId": "p038",
           "points": 25
+        }
+      ]
+    },
+    {
+      "id": "t_mxvqy8zi9tqvux",
+      "name": "41 тур. Свободная пирамида",
+      "date": "2026-12-13",
+      "type": "mini",
+      "results": [
+        {
+          "playerId": "p003",
+          "points": 500
+        },
+        {
+          "playerId": "p002",
+          "points": 300
+        },
+        {
+          "playerId": "p006",
+          "points": 180
+        },
+        {
+          "playerId": "p017",
+          "points": 180
+        },
+        {
+          "playerId": "p035",
+          "points": 90
+        },
+        {
+          "playerId": "p004",
+          "points": 90
+        },
+        {
+          "playerId": "p005",
+          "points": 90
+        },
+        {
+          "playerId": "p008",
+          "points": 90
+        },
+        {
+          "playerId": "p021",
+          "points": 45
+        },
+        {
+          "playerId": "p027",
+          "points": 45
+        },
+        {
+          "playerId": "p026",
+          "points": 45
+        },
+        {
+          "playerId": "p_mxvqy8zi74r949",
+          "points": 45
+        },
+        {
+          "playerId": "p029",
+          "points": 45
+        },
+        {
+          "playerId": "p011",
+          "points": 45
         }
       ]
     }
