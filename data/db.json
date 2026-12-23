@@ -4341,6 +4341,102 @@
           "points": 45
         }
       ]
+    },
+    {
+      "id": "t_mxzql4m55k45f5",
+      "name": "42 тур. Динамичная пирамида",
+      "date": "2026-12-19",
+      "type": "masters",
+      "results": [
+        {
+          "playerId": "p006",
+          "points": 1000
+        },
+        {
+          "playerId": "p003",
+          "points": 600
+        },
+        {
+          "playerId": "p015",
+          "points": 360
+        },
+        {
+          "playerId": "p020",
+          "points": 360
+        },
+        {
+          "playerId": "p002",
+          "points": 180
+        },
+        {
+          "playerId": "p035",
+          "points": 180
+        },
+        {
+          "playerId": "p012",
+          "points": 180
+        },
+        {
+          "playerId": "p008",
+          "points": 180
+        },
+        {
+          "playerId": "p005",
+          "points": 90
+        },
+        {
+          "playerId": "p017",
+          "points": 90
+        },
+        {
+          "playerId": "p001",
+          "points": 90
+        },
+        {
+          "playerId": "p004",
+          "points": 90
+        },
+        {
+          "playerId": "p034",
+          "points": 45
+        },
+        {
+          "playerId": "p022",
+          "points": 45
+        },
+        {
+          "playerId": "p040",
+          "points": 45
+        },
+        {
+          "playerId": "p011",
+          "points": 45
+        },
+        {
+          "playerId": "p026",
+          "points": 25
+        },
+        {
+          "playerId": "p042",
+          "points": 25
+        },
+        {
+          "playerId": "p039",
+          "points": 25
+        },
+        {
+          "playerId": "p023",
+          "points": 25
+        },
+        {
+          "playerId": "p029",
+          "points": 25
+        },
+        {
+          "playerId": "p021",
+          "points": 25
+        }
+      ]
     }
   ]
 }
